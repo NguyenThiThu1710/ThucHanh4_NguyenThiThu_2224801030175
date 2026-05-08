@@ -1,0 +1,285 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #f4f4f4; 
+}
+
+#container { 
+    width: 1000px; 
+    margin: 0 auto; 
+    background: #fff; 
+    overflow: hidden; 
+    border: 1px solid #ccc; 
+}
+
+header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-end; 
+    padding: 10px 0 0 0; 
+}
+
+.logo-box { 
+    padding-left: 10px; 
+}
+
+.banner { 
+    width: 220px; 
+    height: auto; 
+    display: block; 
+}
+
+.user-menu { 
+    display: flex; 
+    align-items: flex-end; 
+    gap: 15px; 
+    padding-right: 10px; 
+    margin-bottom: 2px; 
+}
+
+.menu-item { 
+    display: flex; 
+    align-items: center; 
+    gap: 4px; 
+}
+
+.icon { 
+    width: 20px; 
+    height: auto; 
+}
+
+.user-menu a { 
+    text-decoration: none; 
+    color: #1e62a1; 
+    font-size: 12px; 
+    font-weight: bold; 
+}
+
+.user-menu a:hover { 
+    text-decoration: underline; 
+}
+
+nav { 
+    background: #7ba428; 
+    height: 40px; 
+    margin-top: 0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 0 10px; 
+}
+
+nav ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    display: flex; 
+    gap: 20px; 
+}
+
+nav ul li a { 
+    color: #fff; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 13px; 
+    text-transform: uppercase; 
+}
+
+.search-box input[type="text"] { 
+    padding: 5px; 
+    width: 200px; 
+    border: none; 
+    border-radius: 3px; 
+}
+
+.search-box input[type="submit"] { 
+    padding: 5px 10px; 
+    background: #fff; 
+    border: none; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+
+.main-banner {
+    width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.main-banner img {
+    width: 100%;
+    height: auto; 
+    display: block; 
+    margin-top: 5px; 
+    margin-bottom: 10px; 
+}
+
+aside#left { 
+    width: 200px; 
+    float: left; 
+    padding: 10px; 
+    border-right: 1px solid #ddd; 
+    min-height: 500px; 
+    margin-top: 10px; 
+    box-sizing: border-box; 
+}
+
+aside#right {
+    width: 200px;
+    float: right; 
+    padding: 10px;
+    border-left: 1px solid #ddd;
+    min-height: 500px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+section { 
+    width: 600px; 
+    float: left; 
+    padding: 15px; 
+    margin-top: 10px; 
+    box-sizing: border-box; 
+}
+
+.menu p { 
+    background: #1e62a1; 
+    color: #fff; 
+    padding: 10px; 
+    margin: 0; 
+    font-weight: bold; 
+    font-size: 13px; 
+}
+
+.menu ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 10px 0; 
+}
+
+.menu ul li { 
+    padding: 8px 0; 
+    border-bottom: 1px dotted #ccc; 
+}
+
+.menu ul li a { 
+    text-decoration: none; 
+    color: #333; 
+    font-size: 13px; 
+}
+
+.menu ul li a:hover { 
+    color: #1e62a1; 
+}
+
+section > p { 
+    background: linear-gradient(to bottom, #4fa1f3 0%, #1e62a1 100%);
+    color: #fff; 
+    padding: 10px; 
+    font-weight: bold; 
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.sach { 
+    width: 170px; 
+    float: left; 
+    margin: 10px; 
+    text-align: center; 
+    height: 350px; 
+    padding: 10px;
+    background-color: #d1e9f7;
+    border: 1px solid #add8e6;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.sach:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    background-color: #b3d9ff;
+}
+
+.tensach { 
+    height: 45px; 
+    overflow: hidden; 
+    margin-bottom: 10px; 
+}
+
+.tensach a { 
+    text-decoration: underline; 
+    color: #1e62a1; 
+    font-weight: bold; 
+    font-size: 12px; 
+}
+
+.hinhsach { 
+    width: 120px; 
+    height: 160px; 
+    object-fit: cover; 
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.dongia { 
+    color: #333; 
+    font-size: 13px; 
+    margin: 10px 0; 
+}
+
+.gia { 
+    color: #ff0000;
+    font-weight: bold; 
+}
+
+.nutchonmua { 
+    width: 100px; 
+    cursor: pointer; 
+    transition: transform 0.2s;
+}
+
+.nutchonmua:hover {
+    transform: scale(1.1);
+}
+
+.item-best {
+    padding: 10px 0;
+    border-bottom: 1px dotted #ccc;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-best img {
+    border: 1px solid #ddd;
+    padding: 2px;
+}
+
+.item-best a {
+    text-decoration: none;
+    color: #333;
+    font-size: 11px;
+}
+
+.item-best a:hover {
+    color: #1e62a1;
+}
+
+.thong-ke {
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+footer { 
+    clear: both; 
+    background: #7ba428; 
+    color: #fff; 
+    text-align: center; 
+    padding: 15px; 
+    font-size: 12px; 
+}
